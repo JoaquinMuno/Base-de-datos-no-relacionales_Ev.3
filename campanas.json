@@ -1,0 +1,295 @@
+[
+ {
+  "_id": "camp_1",
+  "nombre": "Verano Tech",
+  "fecha_inicio": "2025-04-16T00:00:00",
+  "fecha_fin": "2025-05-13T23:59:59",
+  "objetivo": "Aumentar engagement",
+  "publicaciones_asociadas": [
+   "pub_17",
+   "pub_443",
+   "pub_190",
+   "pub_431",
+   "pub_460",
+   "pub_583",
+   "pub_362",
+   "pub_529",
+   "pub_527",
+   "pub_158",
+   "pub_176",
+   "pub_314"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 135,
+   "comentarios": 52
+  }
+ },
+ {
+  "_id": "camp_2",
+  "nombre": "Vuelta a Clases",
+  "fecha_inicio": "2025-02-10T00:00:00",
+  "fecha_fin": "2025-03-03T23:59:59",
+  "objetivo": "Aumentar engagement",
+  "publicaciones_asociadas": [
+   "pub_248",
+   "pub_289",
+   "pub_99",
+   "pub_333",
+   "pub_38",
+   "pub_559",
+   "pub_132",
+   "pub_239"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 75,
+   "comentarios": 27
+  }
+ },
+ {
+  "_id": "camp_3",
+  "nombre": "Copa ContentFlow",
+  "fecha_inicio": "2025-04-09T00:00:00",
+  "fecha_fin": "2025-05-14T23:59:59",
+  "objetivo": "Captar nuevos usuarios",
+  "publicaciones_asociadas": [
+   "pub_542",
+   "pub_13",
+   "pub_190",
+   "pub_69",
+   "pub_172",
+   "pub_558",
+   "pub_287",
+   "pub_90",
+   "pub_447"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 70,
+   "comentarios": 15
+  }
+ },
+ {
+  "_id": "camp_4",
+  "nombre": "Mes del Libro",
+  "fecha_inicio": "2025-03-20T00:00:00",
+  "fecha_fin": "2025-04-29T23:59:59",
+  "objetivo": "Aumentar engagement",
+  "publicaciones_asociadas": [
+   "pub_251",
+   "pub_580",
+   "pub_291",
+   "pub_240",
+   "pub_157",
+   "pub_407",
+   "pub_235",
+   "pub_369",
+   "pub_73",
+   "pub_298"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 80,
+   "comentarios": 36
+  }
+ },
+ {
+  "_id": "camp_5",
+  "nombre": "Maratón de Series",
+  "fecha_inicio": "2025-04-16T00:00:00",
+  "fecha_fin": "2025-05-11T23:59:59",
+  "objetivo": "Captar nuevos usuarios",
+  "publicaciones_asociadas": [
+   "pub_373",
+   "pub_59",
+   "pub_71",
+   "pub_485",
+   "pub_175",
+   "pub_253",
+   "pub_158",
+   "pub_313",
+   "pub_282",
+   "pub_121",
+   "pub_575",
+   "pub_184",
+   "pub_468",
+   "pub_435"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 170,
+   "comentarios": 60
+  }
+ },
+ {
+  "_id": "camp_6",
+  "nombre": "Desafío Running",
+  "fecha_inicio": "2025-05-17T00:00:00",
+  "fecha_fin": "2025-06-13T23:59:59",
+  "objetivo": "Promover contenido",
+  "publicaciones_asociadas": [
+   "pub_199",
+   "pub_101",
+   "pub_507",
+   "pub_537",
+   "pub_12",
+   "pub_61",
+   "pub_406",
+   "pub_262",
+   "pub_564",
+   "pub_192",
+   "pub_376",
+   "pub_67",
+   "pub_398",
+   "pub_393"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 165,
+   "comentarios": 60
+  }
+ },
+ {
+  "_id": "camp_7",
+  "nombre": "IA para Todos",
+  "fecha_inicio": "2025-04-12T00:00:00",
+  "fecha_fin": "2025-05-21T23:59:59",
+  "objetivo": "Promover contenido",
+  "publicaciones_asociadas": [
+   "pub_500",
+   "pub_230",
+   "pub_9",
+   "pub_411",
+   "pub_527",
+   "pub_252",
+   "pub_106",
+   "pub_485",
+   "pub_298",
+   "pub_90"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 115,
+   "comentarios": 32
+  }
+ },
+ {
+  "_id": "camp_8",
+  "nombre": "Festival de Cultura",
+  "fecha_inicio": "2025-03-15T00:00:00",
+  "fecha_fin": "2025-04-16T23:59:59",
+  "objetivo": "Promover contenido",
+  "publicaciones_asociadas": [
+   "pub_252",
+   "pub_455",
+   "pub_522",
+   "pub_8",
+   "pub_557",
+   "pub_73",
+   "pub_205",
+   "pub_149",
+   "pub_269",
+   "pub_287",
+   "pub_118",
+   "pub_500",
+   "pub_300"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 110,
+   "comentarios": 31
+  }
+ },
+ {
+  "_id": "camp_9",
+  "nombre": "Tips de Estudio",
+  "fecha_inicio": "2025-01-30T00:00:00",
+  "fecha_fin": "2025-03-16T23:59:59",
+  "objetivo": "Aumentar engagement",
+  "publicaciones_asociadas": [
+   "pub_319",
+   "pub_508",
+   "pub_166",
+   "pub_183",
+   "pub_424",
+   "pub_276",
+   "pub_379",
+   "pub_467",
+   "pub_275",
+   "pub_322",
+   "pub_573",
+   "pub_21",
+   "pub_483"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 90,
+   "comentarios": 43
+  }
+ },
+ {
+  "_id": "camp_10",
+  "nombre": "Gamers Unidos",
+  "fecha_inicio": "2025-03-05T00:00:00",
+  "fecha_fin": "2025-04-01T23:59:59",
+  "objetivo": "Aumentar engagement",
+  "publicaciones_asociadas": [
+   "pub_73",
+   "pub_33",
+   "pub_27",
+   "pub_30",
+   "pub_291",
+   "pub_128",
+   "pub_242",
+   "pub_285",
+   "pub_535",
+   "pub_588"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 75,
+   "comentarios": 32
+  }
+ },
+ {
+  "_id": "camp_11",
+  "nombre": "Cine en Casa",
+  "fecha_inicio": "2025-01-25T00:00:00",
+  "fecha_fin": "2025-02-23T23:59:59",
+  "objetivo": "Promover contenido",
+  "publicaciones_asociadas": [
+   "pub_113",
+   "pub_333",
+   "pub_319",
+   "pub_38",
+   "pub_417",
+   "pub_159",
+   "pub_78",
+   "pub_213",
+   "pub_6",
+   "pub_220",
+   "pub_2"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 110,
+   "comentarios": 27
+  }
+ },
+ {
+  "_id": "camp_12",
+  "nombre": "Innovación Abierta",
+  "fecha_inicio": "2025-04-03T00:00:00",
+  "fecha_fin": "2025-05-09T23:59:59",
+  "objetivo": "Aumentar engagement",
+  "publicaciones_asociadas": [
+   "pub_165",
+   "pub_139",
+   "pub_259",
+   "pub_190",
+   "pub_205",
+   "pub_29",
+   "pub_534",
+   "pub_23",
+   "pub_172",
+   "pub_497",
+   "pub_204",
+   "pub_50",
+   "pub_529"
+  ],
+  "metricas_objetivo": {
+   "reacciones": 85,
+   "comentarios": 20
+  }
+ }
+]

@@ -1,0 +1,7002 @@
+[
+ {
+  "_id": "pub_1",
+  "usuario_id": "user_260",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-12T10:48:38",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_2",
+  "usuario_id": "user_47",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-04T22:44:11",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_3",
+  "usuario_id": "user_184",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-05-22T21:46:31",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_4",
+  "usuario_id": "user_293",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-09T19:08:08",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_5",
+  "usuario_id": "user_83",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-25T07:56:36",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_6",
+  "usuario_id": "user_157",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-02-09T20:25:57",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_7",
+  "usuario_id": "user_288",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-15T06:01:16",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_8",
+  "usuario_id": "user_274",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-04-04T09:02:22",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_9",
+  "usuario_id": "user_174",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-27T21:23:28",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_10",
+  "usuario_id": "user_293",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-26T05:12:08",
+  "categoria": "Tecnología",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_11",
+  "usuario_id": "user_154",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-10T23:31:55",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#musica",
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_12",
+  "usuario_id": "user_114",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-17T19:53:41",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#series",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_13",
+  "usuario_id": "user_275",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-04-13T07:35:06",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_14",
+  "usuario_id": "user_293",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-05T03:05:57",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_15",
+  "usuario_id": "user_202",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-04-20T07:53:00",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_16",
+  "usuario_id": "user_98",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-26T23:01:31",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_17",
+  "usuario_id": "user_208",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-19T12:08:16",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_18",
+  "usuario_id": "user_70",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-30T13:57:54",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#tenis"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_19",
+  "usuario_id": "user_87",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-05-19T10:08:30",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_20",
+  "usuario_id": "user_300",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-10T22:10:36",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_21",
+  "usuario_id": "user_223",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-13T10:50:14",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_22",
+  "usuario_id": "user_227",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-05-21T22:15:57",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#cine"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_23",
+  "usuario_id": "user_192",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-04-12T08:39:54",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#educacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_24",
+  "usuario_id": "user_218",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-17T07:05:49",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_25",
+  "usuario_id": "user_272",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-28T19:57:26",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_26",
+  "usuario_id": "user_103",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-26T22:46:07",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_27",
+  "usuario_id": "user_256",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-03-07T18:39:21",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_28",
+  "usuario_id": "user_30",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-06-01T21:19:14",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_29",
+  "usuario_id": "user_246",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-05-06T03:52:16",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_30",
+  "usuario_id": "user_16",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-03-16T21:49:18",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#humor"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_31",
+  "usuario_id": "user_57",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-09T06:06:53",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_32",
+  "usuario_id": "user_227",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-15T11:00:58",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_33",
+  "usuario_id": "user_94",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-18T17:53:29",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_34",
+  "usuario_id": "user_15",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-06-24T20:03:03",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_35",
+  "usuario_id": "user_218",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-08T22:48:44",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_36",
+  "usuario_id": "user_51",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-26T01:28:08",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#cine",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_37",
+  "usuario_id": "user_55",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-05-28T11:55:48",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_38",
+  "usuario_id": "user_206",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-18T07:36:01",
+  "categoria": "Tecnología",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_39",
+  "usuario_id": "user_88",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-10T18:07:33",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_40",
+  "usuario_id": "user_117",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-31T09:53:17",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#humor"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_41",
+  "usuario_id": "user_102",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-29T15:37:23",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_42",
+  "usuario_id": "user_104",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-11T15:29:08",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_43",
+  "usuario_id": "user_103",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-15T03:48:35",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_44",
+  "usuario_id": "user_151",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-06-08T21:28:21",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_45",
+  "usuario_id": "user_111",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-05T12:19:47",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_46",
+  "usuario_id": "user_42",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-20T04:46:17",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#futbol",
+   "#running"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_47",
+  "usuario_id": "user_272",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-07T16:21:55",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_48",
+  "usuario_id": "user_293",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-04-21T20:42:26",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_49",
+  "usuario_id": "user_127",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-14T13:27:50",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_50",
+  "usuario_id": "user_207",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-04-15T12:05:47",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_51",
+  "usuario_id": "user_82",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-04-11T12:33:25",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_52",
+  "usuario_id": "user_21",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-02-25T11:08:52",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_53",
+  "usuario_id": "user_293",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-31T13:55:44",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_54",
+  "usuario_id": "user_151",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-06-29T17:54:43",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_55",
+  "usuario_id": "user_164",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-12T21:10:16",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_56",
+  "usuario_id": "user_194",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-06-22T19:49:33",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_57",
+  "usuario_id": "user_196",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-20T21:11:08",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#series",
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_58",
+  "usuario_id": "user_300",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-03T19:29:31",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_59",
+  "usuario_id": "user_111",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-04-18T07:17:53",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_60",
+  "usuario_id": "user_143",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-01-09T12:57:17",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_61",
+  "usuario_id": "user_221",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-23T13:26:43",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#gadgets",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_62",
+  "usuario_id": "user_95",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-03T22:58:49",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_63",
+  "usuario_id": "user_146",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-20T13:25:47",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_64",
+  "usuario_id": "user_263",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-01T17:19:32",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_65",
+  "usuario_id": "user_151",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-22T08:59:27",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_66",
+  "usuario_id": "user_151",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-02-07T21:17:36",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_67",
+  "usuario_id": "user_38",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-03T10:41:36",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_68",
+  "usuario_id": "user_293",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-05-06T19:18:18",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_69",
+  "usuario_id": "user_276",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-04-12T14:49:32",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_70",
+  "usuario_id": "user_103",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-06-27T07:20:14",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_71",
+  "usuario_id": "user_111",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-01T18:18:00",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_72",
+  "usuario_id": "user_227",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-12T19:17:26",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_73",
+  "usuario_id": "user_125",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-28T14:54:34",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_74",
+  "usuario_id": "user_278",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-05-02T07:48:45",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_75",
+  "usuario_id": "user_151",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-07T10:29:17",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_76",
+  "usuario_id": "user_289",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-02T11:20:38",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_77",
+  "usuario_id": "user_151",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-05-08T09:16:33",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_78",
+  "usuario_id": "user_208",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-02-12T18:57:15",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_79",
+  "usuario_id": "user_227",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-06-17T22:07:52",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_80",
+  "usuario_id": "user_89",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-17T13:29:17",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_81",
+  "usuario_id": "user_227",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-02-28T11:07:39",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_82",
+  "usuario_id": "user_268",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-07T14:58:54",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_83",
+  "usuario_id": "user_94",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-05-13T19:25:52",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#cine",
+   "#series"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_84",
+  "usuario_id": "user_167",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-01-10T13:54:20",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_85",
+  "usuario_id": "user_94",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-01T15:39:48",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_86",
+  "usuario_id": "user_268",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-05-08T20:48:58",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#cine"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_87",
+  "usuario_id": "user_191",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-27T17:42:26",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_88",
+  "usuario_id": "user_15",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-23T10:11:56",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_89",
+  "usuario_id": "user_146",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-06-22T19:22:39",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_90",
+  "usuario_id": "user_151",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-26T18:30:37",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_91",
+  "usuario_id": "user_42",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-06-21T20:48:17",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_92",
+  "usuario_id": "user_41",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-06T18:33:05",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#tecnologia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_93",
+  "usuario_id": "user_225",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-03-29T20:20:16",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_94",
+  "usuario_id": "user_79",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-20T21:47:11",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#series"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_95",
+  "usuario_id": "user_103",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-03-25T23:20:16",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_96",
+  "usuario_id": "user_189",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-02-14T00:44:19",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_97",
+  "usuario_id": "user_293",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-17T11:50:25",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_98",
+  "usuario_id": "user_103",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-02-11T15:57:59",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_99",
+  "usuario_id": "user_189",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-14T09:09:08",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_100",
+  "usuario_id": "user_188",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-05T10:27:48",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_101",
+  "usuario_id": "user_103",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-20T12:43:17",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_102",
+  "usuario_id": "user_293",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-02T17:50:01",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#educacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_103",
+  "usuario_id": "user_147",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-03-21T06:13:59",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_104",
+  "usuario_id": "user_263",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-13T11:33:36",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_105",
+  "usuario_id": "user_122",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-01-21T18:18:24",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_106",
+  "usuario_id": "user_282",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-05-07T09:15:06",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_107",
+  "usuario_id": "user_37",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-03-28T05:48:27",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_108",
+  "usuario_id": "user_221",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-08T12:39:53",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_109",
+  "usuario_id": "user_195",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-18T14:28:13",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_110",
+  "usuario_id": "user_151",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-05-11T11:16:24",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_111",
+  "usuario_id": "user_103",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-04-08T08:00:06",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_112",
+  "usuario_id": "user_211",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-30T20:04:47",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_113",
+  "usuario_id": "user_132",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-02-19T23:50:46",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#libros"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_114",
+  "usuario_id": "user_65",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-15T14:25:46",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#tenis",
+   "#futbol"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_115",
+  "usuario_id": "user_51",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-05-28T11:42:24",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_116",
+  "usuario_id": "user_103",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-06-23T14:31:28",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_117",
+  "usuario_id": "user_206",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-02-13T19:36:50",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_118",
+  "usuario_id": "user_87",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-06T21:18:27",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_119",
+  "usuario_id": "user_95",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-08T10:16:37",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_120",
+  "usuario_id": "user_208",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-06-18T08:59:30",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_121",
+  "usuario_id": "user_288",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-05-06T00:12:49",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_122",
+  "usuario_id": "user_113",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-29T16:26:38",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_123",
+  "usuario_id": "user_167",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-02-21T12:37:11",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_124",
+  "usuario_id": "user_153",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-22T20:30:30",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_125",
+  "usuario_id": "user_237",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-02-08T08:07:02",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_126",
+  "usuario_id": "user_176",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-18T22:33:36",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#gaming",
+   "#humor"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_127",
+  "usuario_id": "user_186",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-06T21:43:34",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_128",
+  "usuario_id": "user_258",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-03-26T22:12:11",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_129",
+  "usuario_id": "user_69",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-20T19:30:50",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_130",
+  "usuario_id": "user_293",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-05-14T19:46:35",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_131",
+  "usuario_id": "user_59",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-06-21T15:05:29",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_132",
+  "usuario_id": "user_77",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-27T09:16:22",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_133",
+  "usuario_id": "user_53",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-20T14:20:52",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#series"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_134",
+  "usuario_id": "user_90",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-05-22T09:54:21",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_135",
+  "usuario_id": "user_94",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-03-10T19:19:50",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_136",
+  "usuario_id": "user_293",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-02-13T20:55:00",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#tips",
+   "#educacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_137",
+  "usuario_id": "user_163",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-06-07T14:59:05",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_138",
+  "usuario_id": "user_272",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-04T20:12:29",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_139",
+  "usuario_id": "user_211",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-29T06:01:50",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#ia",
+   "#gadgets"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_140",
+  "usuario_id": "user_211",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-03-16T18:52:53",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_141",
+  "usuario_id": "user_19",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-01-18T22:29:09",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_142",
+  "usuario_id": "user_178",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-03T10:18:46",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_143",
+  "usuario_id": "user_276",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-21T09:04:31",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_144",
+  "usuario_id": "user_80",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-17T17:14:08",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_145",
+  "usuario_id": "user_280",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-04-01T14:52:56",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#deportes"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_146",
+  "usuario_id": "user_211",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-19T21:30:00",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_147",
+  "usuario_id": "user_293",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-02-08T20:17:32",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_148",
+  "usuario_id": "user_148",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-03-17T22:08:19",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_149",
+  "usuario_id": "user_151",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-04-05T12:02:23",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_150",
+  "usuario_id": "user_282",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-19T04:38:58",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#gadgets",
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_151",
+  "usuario_id": "user_293",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-25T07:37:31",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje",
+   "#estudio"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_152",
+  "usuario_id": "user_213",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-10T06:06:46",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_153",
+  "usuario_id": "user_196",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-08T17:10:21",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_154",
+  "usuario_id": "user_229",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-02-25T19:03:49",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_155",
+  "usuario_id": "user_198",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-20T21:57:09",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_156",
+  "usuario_id": "user_97",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-05-07T19:49:10",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#aprendizaje",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_157",
+  "usuario_id": "user_98",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-05T13:24:03",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_158",
+  "usuario_id": "user_184",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-04-26T21:45:22",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_159",
+  "usuario_id": "user_63",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-02-15T14:33:22",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#cultura"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_160",
+  "usuario_id": "user_163",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-01-30T18:34:49",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_161",
+  "usuario_id": "user_271",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-26T15:15:42",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_162",
+  "usuario_id": "user_74",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-02-01T08:51:22",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_163",
+  "usuario_id": "user_274",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-05-08T18:28:37",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_164",
+  "usuario_id": "user_53",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-06-29T09:43:49",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_165",
+  "usuario_id": "user_242",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-05-08T21:04:58",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_166",
+  "usuario_id": "user_151",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-02-20T23:20:06",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_167",
+  "usuario_id": "user_151",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-06-12T19:03:05",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#libros"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_168",
+  "usuario_id": "user_189",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-29T17:40:04",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_169",
+  "usuario_id": "user_142",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-02-01T09:23:53",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_170",
+  "usuario_id": "user_97",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-13T05:24:27",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_171",
+  "usuario_id": "user_18",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-17T19:49:10",
+  "categoria": "Tecnología",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_172",
+  "usuario_id": "user_151",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-02T05:54:58",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#cultura"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_173",
+  "usuario_id": "user_56",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-02T09:08:55",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_174",
+  "usuario_id": "user_82",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-08T06:25:59",
+  "categoria": "Tecnología",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_175",
+  "usuario_id": "user_225",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-06T13:27:33",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_176",
+  "usuario_id": "user_167",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-05-12T03:29:25",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#educacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_177",
+  "usuario_id": "user_206",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-05-27T14:27:48",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_178",
+  "usuario_id": "user_253",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-23T03:29:20",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_179",
+  "usuario_id": "user_74",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-04-13T14:21:13",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_180",
+  "usuario_id": "user_275",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-05-13T06:31:26",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#tips"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_181",
+  "usuario_id": "user_95",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-03-06T18:24:12",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_182",
+  "usuario_id": "user_189",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-03-22T09:16:10",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_183",
+  "usuario_id": "user_213",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-11T07:00:12",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_184",
+  "usuario_id": "user_33",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-09T10:48:58",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_185",
+  "usuario_id": "user_227",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-05T22:02:54",
+  "categoria": "Deportes",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_186",
+  "usuario_id": "user_50",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-02T16:32:32",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_187",
+  "usuario_id": "user_136",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-03-02T20:46:20",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#cultura",
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_188",
+  "usuario_id": "user_145",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-01T15:08:02",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_189",
+  "usuario_id": "user_102",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-06-27T13:02:27",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_190",
+  "usuario_id": "user_242",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-05T20:55:14",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_191",
+  "usuario_id": "user_235",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-07T08:46:38",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_192",
+  "usuario_id": "user_151",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-06-04T21:08:08",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_193",
+  "usuario_id": "user_97",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-11T10:03:25",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_194",
+  "usuario_id": "user_95",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-06-24T06:40:04",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_195",
+  "usuario_id": "user_164",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-31T23:53:11",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_196",
+  "usuario_id": "user_20",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-02T22:14:04",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_197",
+  "usuario_id": "user_153",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-01-11T23:34:30",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#gaming"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_198",
+  "usuario_id": "user_218",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-03-12T05:41:39",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_199",
+  "usuario_id": "user_94",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-09T17:47:29",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol",
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_200",
+  "usuario_id": "user_282",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-18T13:35:57",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_201",
+  "usuario_id": "user_189",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-02-06T22:27:21",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_202",
+  "usuario_id": "user_99",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-06-30T21:52:21",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_203",
+  "usuario_id": "user_77",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-05-02T07:02:11",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_204",
+  "usuario_id": "user_18",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-21T13:40:16",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_205",
+  "usuario_id": "user_282",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-08T02:59:00",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_206",
+  "usuario_id": "user_151",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-05-14T08:56:20",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_207",
+  "usuario_id": "user_129",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-09T11:49:22",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_208",
+  "usuario_id": "user_30",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-22T22:02:46",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_209",
+  "usuario_id": "user_164",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-21T07:01:46",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis",
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_210",
+  "usuario_id": "user_151",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-04-15T05:11:58",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_211",
+  "usuario_id": "user_103",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-09T08:43:45",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_212",
+  "usuario_id": "user_18",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-02T23:16:37",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_213",
+  "usuario_id": "user_196",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-02-10T21:13:11",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_214",
+  "usuario_id": "user_224",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-03-03T14:44:07",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_215",
+  "usuario_id": "user_184",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-04-22T12:24:40",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_216",
+  "usuario_id": "user_266",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-11T17:20:59",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_217",
+  "usuario_id": "user_45",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-02T21:44:30",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_218",
+  "usuario_id": "user_103",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-15T16:48:15",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion",
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_219",
+  "usuario_id": "user_103",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-04-19T08:58:58",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_220",
+  "usuario_id": "user_101",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-22T09:41:09",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_221",
+  "usuario_id": "user_220",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-06-27T06:37:16",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_222",
+  "usuario_id": "user_122",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-03-17T10:40:56",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_223",
+  "usuario_id": "user_241",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-31T11:37:27",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#aprendizaje",
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_224",
+  "usuario_id": "user_207",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-26T20:41:07",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#estudio",
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_225",
+  "usuario_id": "user_176",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-01-09T07:10:21",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_226",
+  "usuario_id": "user_211",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-11T20:53:25",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_227",
+  "usuario_id": "user_31",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-26T19:57:46",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_228",
+  "usuario_id": "user_123",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-09T19:55:56",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_229",
+  "usuario_id": "user_184",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-21T18:11:51",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_230",
+  "usuario_id": "user_95",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-07T10:07:16",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_231",
+  "usuario_id": "user_276",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-03T17:27:05",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_232",
+  "usuario_id": "user_169",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-04-20T08:36:26",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_233",
+  "usuario_id": "user_293",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-31T09:18:02",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_234",
+  "usuario_id": "user_2",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-01-17T13:22:36",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#gadgets",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_235",
+  "usuario_id": "user_102",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-24T17:08:20",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_236",
+  "usuario_id": "user_116",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-04-30T19:49:48",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_237",
+  "usuario_id": "user_151",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-02-25T12:07:41",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol",
+   "#tenis"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_238",
+  "usuario_id": "user_98",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-24T08:25:30",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_239",
+  "usuario_id": "user_164",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-16T15:29:42",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia",
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_240",
+  "usuario_id": "user_218",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-30T14:24:55",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_241",
+  "usuario_id": "user_30",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-02-02T13:24:00",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_242",
+  "usuario_id": "user_108",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-03-18T21:18:05",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_243",
+  "usuario_id": "user_157",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-02-23T20:54:36",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_244",
+  "usuario_id": "user_65",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-05-07T22:39:20",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_245",
+  "usuario_id": "user_151",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-14T18:36:47",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_246",
+  "usuario_id": "user_291",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-07T22:13:50",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_247",
+  "usuario_id": "user_227",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-03T13:00:07",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#gadgets",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_248",
+  "usuario_id": "user_203",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-02-14T07:48:36",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_249",
+  "usuario_id": "user_206",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-07T13:07:30",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_250",
+  "usuario_id": "user_293",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-01-06T20:03:18",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_251",
+  "usuario_id": "user_167",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-04-09T21:02:34",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_252",
+  "usuario_id": "user_220",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-13T12:12:42",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_253",
+  "usuario_id": "user_120",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-21T12:27:39",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#tenis"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_254",
+  "usuario_id": "user_194",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-26T11:06:43",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_255",
+  "usuario_id": "user_184",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-03T19:30:00",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_256",
+  "usuario_id": "user_219",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-08T23:35:06",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_257",
+  "usuario_id": "user_97",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-03-11T11:06:48",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_258",
+  "usuario_id": "user_197",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-02-16T19:24:54",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_259",
+  "usuario_id": "user_189",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-26T06:36:43",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_260",
+  "usuario_id": "user_255",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-06-29T11:09:48",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_261",
+  "usuario_id": "user_197",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-02T17:37:34",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#series",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_262",
+  "usuario_id": "user_229",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-06-06T15:48:34",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_263",
+  "usuario_id": "user_228",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-13T08:31:17",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_264",
+  "usuario_id": "user_18",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-04-12T21:53:17",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_265",
+  "usuario_id": "user_242",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-01-23T17:01:51",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_266",
+  "usuario_id": "user_94",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-01-23T16:23:53",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_267",
+  "usuario_id": "user_241",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-01-30T07:20:32",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_268",
+  "usuario_id": "user_31",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-02T10:47:23",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_269",
+  "usuario_id": "user_16",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-16T16:51:10",
+  "categoria": "Deportes",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_270",
+  "usuario_id": "user_293",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-13T08:15:18",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#series"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_271",
+  "usuario_id": "user_189",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-26T06:11:56",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_272",
+  "usuario_id": "user_37",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-05-09T12:52:11",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_273",
+  "usuario_id": "user_266",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-01-17T00:22:13",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#humor",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_274",
+  "usuario_id": "user_258",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-01-11T12:29:40",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_275",
+  "usuario_id": "user_282",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-02-25T19:44:08",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor",
+   "#gaming"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_276",
+  "usuario_id": "user_157",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-04T18:35:24",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_277",
+  "usuario_id": "user_50",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-21T02:34:24",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_278",
+  "usuario_id": "user_300",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-27T00:08:33",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_279",
+  "usuario_id": "user_70",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-12T17:57:22",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_280",
+  "usuario_id": "user_15",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-10T23:42:12",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_281",
+  "usuario_id": "user_271",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-01T21:08:53",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_282",
+  "usuario_id": "user_218",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-29T09:27:05",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis",
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_283",
+  "usuario_id": "user_286",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-23T09:27:10",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_284",
+  "usuario_id": "user_282",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-02-23T14:04:17",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_285",
+  "usuario_id": "user_2",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-29T14:23:24",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_286",
+  "usuario_id": "user_273",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-15T20:33:30",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_287",
+  "usuario_id": "user_70",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-14T11:34:29",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_288",
+  "usuario_id": "user_227",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-03-05T15:08:09",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_289",
+  "usuario_id": "user_151",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-25T11:04:09",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_290",
+  "usuario_id": "user_276",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-02-04T05:26:53",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_291",
+  "usuario_id": "user_218",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-25T19:12:26",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_292",
+  "usuario_id": "user_196",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-03-08T17:20:30",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_293",
+  "usuario_id": "user_24",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-29T21:38:44",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#deportes",
+   "#tenis"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_294",
+  "usuario_id": "user_151",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-16T11:28:20",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_295",
+  "usuario_id": "user_252",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-13T22:09:28",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_296",
+  "usuario_id": "user_47",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-09T18:59:45",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_297",
+  "usuario_id": "user_82",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-05T13:24:30",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_298",
+  "usuario_id": "user_151",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-14T07:58:59",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_299",
+  "usuario_id": "user_241",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-06-11T16:48:59",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_300",
+  "usuario_id": "user_218",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-04-11T14:23:04",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_301",
+  "usuario_id": "user_247",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-18T04:33:34",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_302",
+  "usuario_id": "user_20",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-21T20:53:17",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_303",
+  "usuario_id": "user_47",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-30T20:14:23",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_304",
+  "usuario_id": "user_202",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-12T21:03:52",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_305",
+  "usuario_id": "user_118",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-24T21:46:23",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_306",
+  "usuario_id": "user_228",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-03-12T12:39:39",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_307",
+  "usuario_id": "user_60",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-12T20:21:19",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_308",
+  "usuario_id": "user_124",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-25T08:01:21",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_309",
+  "usuario_id": "user_288",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-13T02:18:50",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_310",
+  "usuario_id": "user_80",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-17T21:09:31",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_311",
+  "usuario_id": "user_259",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-01-31T19:24:53",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#gaming",
+   "#humor"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_312",
+  "usuario_id": "user_291",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-04T08:00:32",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_313",
+  "usuario_id": "user_153",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-28T17:06:52",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#series"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_314",
+  "usuario_id": "user_199",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-17T08:21:00",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_315",
+  "usuario_id": "user_211",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-05-21T16:24:50",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_316",
+  "usuario_id": "user_240",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-04-02T22:40:08",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_317",
+  "usuario_id": "user_268",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-10T07:31:27",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_318",
+  "usuario_id": "user_188",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-31T12:16:06",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_319",
+  "usuario_id": "user_256",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-02-14T10:46:04",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#libros",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_320",
+  "usuario_id": "user_268",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-01T23:35:58",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_321",
+  "usuario_id": "user_30",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-01-10T14:33:45",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_322",
+  "usuario_id": "user_289",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-03-07T20:22:15",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_323",
+  "usuario_id": "user_206",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-05-10T16:28:10",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_324",
+  "usuario_id": "user_84",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-15T18:45:25",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_325",
+  "usuario_id": "user_284",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-28T00:58:56",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_326",
+  "usuario_id": "user_131",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-27T21:07:00",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_327",
+  "usuario_id": "user_227",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-06T12:43:22",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_328",
+  "usuario_id": "user_293",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-02-26T09:41:04",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#deportes",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_329",
+  "usuario_id": "user_155",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-08T14:50:32",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#gadgets",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_330",
+  "usuario_id": "user_151",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-28T19:29:07",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis",
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_331",
+  "usuario_id": "user_94",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-23T07:54:13",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_332",
+  "usuario_id": "user_218",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-01-06T14:11:11",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_333",
+  "usuario_id": "user_19",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-10T09:10:51",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_334",
+  "usuario_id": "user_95",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-14T23:41:50",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_335",
+  "usuario_id": "user_63",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-28T20:38:49",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_336",
+  "usuario_id": "user_30",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-01T07:37:05",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_337",
+  "usuario_id": "user_142",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-25T23:29:53",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_338",
+  "usuario_id": "user_237",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-06-06T13:33:19",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#arte",
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_339",
+  "usuario_id": "user_41",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-06-06T07:55:32",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_340",
+  "usuario_id": "user_217",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-03T15:18:02",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#cultura",
+   "#arte"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_341",
+  "usuario_id": "user_16",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-06-06T12:42:57",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_342",
+  "usuario_id": "user_224",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-01-19T21:42:16",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_343",
+  "usuario_id": "user_103",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-05-15T15:57:46",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_344",
+  "usuario_id": "user_103",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-04T20:49:20",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#tips",
+   "#educacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_345",
+  "usuario_id": "user_184",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-05T21:06:43",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_346",
+  "usuario_id": "user_103",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-06T22:26:08",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#gadgets"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_347",
+  "usuario_id": "user_83",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-24T20:45:08",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#cultura"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_348",
+  "usuario_id": "user_128",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-27T21:59:49",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_349",
+  "usuario_id": "user_146",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-08T01:49:16",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_350",
+  "usuario_id": "user_272",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-05-18T17:02:22",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_351",
+  "usuario_id": "user_94",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-03-08T10:10:47",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_352",
+  "usuario_id": "user_19",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-02-06T06:06:04",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_353",
+  "usuario_id": "user_101",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-30T10:16:27",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_354",
+  "usuario_id": "user_244",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-06-22T15:18:55",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_355",
+  "usuario_id": "user_25",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-18T22:07:18",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#educacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_356",
+  "usuario_id": "user_65",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-15T13:09:22",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_357",
+  "usuario_id": "user_119",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-04-25T07:29:47",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_358",
+  "usuario_id": "user_41",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-28T07:52:42",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_359",
+  "usuario_id": "user_218",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-23T07:48:10",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_360",
+  "usuario_id": "user_197",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-27T07:18:38",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_361",
+  "usuario_id": "user_192",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-16T12:22:07",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_362",
+  "usuario_id": "user_183",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-04-21T07:31:27",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_363",
+  "usuario_id": "user_94",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-08T23:48:43",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_364",
+  "usuario_id": "user_38",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-03-03T19:40:24",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_365",
+  "usuario_id": "user_37",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-20T17:40:17",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_366",
+  "usuario_id": "user_206",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-19T08:23:39",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#libros"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_367",
+  "usuario_id": "user_211",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-30T00:06:40",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_368",
+  "usuario_id": "user_155",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-17T10:58:38",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_369",
+  "usuario_id": "user_184",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-31T08:13:43",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_370",
+  "usuario_id": "user_216",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-17T12:45:04",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_371",
+  "usuario_id": "user_218",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-13T22:28:58",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_372",
+  "usuario_id": "user_241",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-02-08T18:02:49",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_373",
+  "usuario_id": "user_91",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-24T12:19:00",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#tecnologia",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_374",
+  "usuario_id": "user_79",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-03-04T09:34:52",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#arte",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_375",
+  "usuario_id": "user_289",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-24T14:09:35",
+  "categoria": "Tecnología",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_376",
+  "usuario_id": "user_111",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-06-12T16:49:51",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_377",
+  "usuario_id": "user_155",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-10T12:22:07",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_378",
+  "usuario_id": "user_167",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-04-16T12:47:04",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#educacion",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_379",
+  "usuario_id": "user_196",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-02-18T19:17:38",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_380",
+  "usuario_id": "user_205",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-10T11:05:04",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_381",
+  "usuario_id": "user_197",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-22T18:24:23",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol",
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_382",
+  "usuario_id": "user_276",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-04-04T16:55:20",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_383",
+  "usuario_id": "user_141",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-08T14:39:43",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_384",
+  "usuario_id": "user_151",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-09T10:56:06",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#deportes",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_385",
+  "usuario_id": "user_60",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-03-19T13:44:01",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#cultura",
+   "#arte"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_386",
+  "usuario_id": "user_293",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-02-06T20:47:57",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_387",
+  "usuario_id": "user_293",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-19T13:53:11",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#gaming",
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_388",
+  "usuario_id": "user_263",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-01-21T20:43:13",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_389",
+  "usuario_id": "user_192",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-06-26T07:19:51",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_390",
+  "usuario_id": "user_30",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-04T18:29:41",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_391",
+  "usuario_id": "user_221",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-26T10:16:01",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#series",
+   "#cine"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_392",
+  "usuario_id": "user_218",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-01-11T08:43:07",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_393",
+  "usuario_id": "user_97",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-05-26T12:36:41",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#series",
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_394",
+  "usuario_id": "user_297",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-02-11T21:39:24",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#arte"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_395",
+  "usuario_id": "user_119",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-01-23T13:25:37",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_396",
+  "usuario_id": "user_151",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-06-02T18:04:28",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_397",
+  "usuario_id": "user_284",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-02T14:30:51",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_398",
+  "usuario_id": "user_288",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-03T20:41:03",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#tenis"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_399",
+  "usuario_id": "user_138",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-22T17:47:54",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#series",
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_400",
+  "usuario_id": "user_293",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-06-15T18:45:50",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_401",
+  "usuario_id": "user_112",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-04T14:23:24",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_402",
+  "usuario_id": "user_113",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-02-16T00:16:39",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_403",
+  "usuario_id": "user_107",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-18T11:34:45",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_404",
+  "usuario_id": "user_74",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-15T17:12:25",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#futbol",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_405",
+  "usuario_id": "user_142",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-25T12:10:16",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_406",
+  "usuario_id": "user_167",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-30T14:15:27",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#arte"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_407",
+  "usuario_id": "user_237",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-31T19:53:30",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_408",
+  "usuario_id": "user_293",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-03-11T14:44:44",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#gadgets",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_409",
+  "usuario_id": "user_227",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-10T16:22:04",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#libros"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_410",
+  "usuario_id": "user_111",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-03-02T20:26:53",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#gaming",
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_411",
+  "usuario_id": "user_117",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-05-19T12:38:37",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_412",
+  "usuario_id": "user_70",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-15T19:09:39",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_413",
+  "usuario_id": "user_103",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-20T17:54:12",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_414",
+  "usuario_id": "user_284",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-06-06T21:49:13",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_415",
+  "usuario_id": "user_82",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-28T20:12:25",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_416",
+  "usuario_id": "user_103",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-06-08T21:26:55",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#tecnologia",
+   "#ia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_417",
+  "usuario_id": "user_95",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-15T16:47:44",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#series"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_418",
+  "usuario_id": "user_45",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-04-29T21:51:46",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_419",
+  "usuario_id": "user_69",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-26T22:22:02",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_420",
+  "usuario_id": "user_111",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-05-14T20:44:27",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_421",
+  "usuario_id": "user_15",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-02-08T21:41:56",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_422",
+  "usuario_id": "user_39",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-01-04T12:43:19",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_423",
+  "usuario_id": "user_29",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-05-28T21:48:36",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_424",
+  "usuario_id": "user_103",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-06T18:07:43",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_425",
+  "usuario_id": "user_46",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-03-24T09:01:40",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_426",
+  "usuario_id": "user_218",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-02-01T11:00:12",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_427",
+  "usuario_id": "user_141",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-12T17:31:24",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#aprendizaje",
+   "#tips"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_428",
+  "usuario_id": "user_263",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-13T09:15:42",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_429",
+  "usuario_id": "user_55",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-03-12T15:43:58",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_430",
+  "usuario_id": "user_103",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-06T09:25:57",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_431",
+  "usuario_id": "user_151",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-05-06T13:42:14",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_432",
+  "usuario_id": "user_103",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-02-25T16:24:26",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#tips",
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_433",
+  "usuario_id": "user_94",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-17T09:27:38",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_434",
+  "usuario_id": "user_122",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-12T11:40:56",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_435",
+  "usuario_id": "user_186",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-05-10T11:18:43",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_436",
+  "usuario_id": "user_275",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-18T15:57:02",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_437",
+  "usuario_id": "user_99",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-18T04:17:45",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_438",
+  "usuario_id": "user_221",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-17T18:40:12",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_439",
+  "usuario_id": "user_43",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-16T08:42:27",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_440",
+  "usuario_id": "user_183",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-17T05:52:06",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_441",
+  "usuario_id": "user_244",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-02-20T14:41:26",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_442",
+  "usuario_id": "user_262",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-17T18:38:30",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_443",
+  "usuario_id": "user_39",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-18T14:42:55",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#tenis",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_444",
+  "usuario_id": "user_293",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-08T06:22:36",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#gadgets",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_445",
+  "usuario_id": "user_38",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-18T15:00:12",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_446",
+  "usuario_id": "user_151",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-11T22:18:44",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_447",
+  "usuario_id": "user_196",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-04-21T21:30:45",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_448",
+  "usuario_id": "user_64",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-05-21T19:46:00",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_449",
+  "usuario_id": "user_218",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-17T02:24:59",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_450",
+  "usuario_id": "user_153",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-07T21:48:21",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_451",
+  "usuario_id": "user_111",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-04-17T17:16:48",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_452",
+  "usuario_id": "user_153",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-03T18:12:20",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#tips",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_453",
+  "usuario_id": "user_288",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-08T17:49:38",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_454",
+  "usuario_id": "user_282",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-05T22:04:52",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_455",
+  "usuario_id": "user_274",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-11T21:22:48",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_456",
+  "usuario_id": "user_120",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-03T18:45:26",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_457",
+  "usuario_id": "user_253",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-05-29T18:42:19",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_458",
+  "usuario_id": "user_242",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-06-11T13:15:14",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_459",
+  "usuario_id": "user_98",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-07T02:45:24",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_460",
+  "usuario_id": "user_121",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-05-07T17:03:01",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_461",
+  "usuario_id": "user_300",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-14T14:11:44",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_462",
+  "usuario_id": "user_89",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-14T01:53:13",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#tecnologia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_463",
+  "usuario_id": "user_112",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-02T21:33:38",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_464",
+  "usuario_id": "user_288",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-01-18T14:50:12",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_465",
+  "usuario_id": "user_20",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-18T11:50:18",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#educacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_466",
+  "usuario_id": "user_210",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-02-22T21:23:14",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_467",
+  "usuario_id": "user_197",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-03-12T11:36:18",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_468",
+  "usuario_id": "user_74",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-04-28T13:01:04",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_469",
+  "usuario_id": "user_43",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-02T13:58:26",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_470",
+  "usuario_id": "user_50",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-05T21:49:42",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_471",
+  "usuario_id": "user_282",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-03-13T21:20:31",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_472",
+  "usuario_id": "user_120",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-18T20:04:31",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_473",
+  "usuario_id": "user_284",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-06-27T04:22:45",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_474",
+  "usuario_id": "user_88",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-01-27T07:54:46",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#series",
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_475",
+  "usuario_id": "user_131",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-06-12T12:51:02",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_476",
+  "usuario_id": "user_159",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-05T22:47:26",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_477",
+  "usuario_id": "user_151",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-04-26T12:43:52",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_478",
+  "usuario_id": "user_103",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-28T20:07:03",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica",
+   "#cultura"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_479",
+  "usuario_id": "user_151",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-07T19:15:37",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_480",
+  "usuario_id": "user_30",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-28T22:48:47",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#series",
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_481",
+  "usuario_id": "user_2",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-15T20:23:05",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_482",
+  "usuario_id": "user_255",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-03-18T10:11:35",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_483",
+  "usuario_id": "user_21",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-02T08:23:05",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_484",
+  "usuario_id": "user_195",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-29T20:34:44",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_485",
+  "usuario_id": "user_53",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-04-22T14:08:45",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_486",
+  "usuario_id": "user_30",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-24T07:47:47",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_487",
+  "usuario_id": "user_282",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-03-10T05:29:22",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_488",
+  "usuario_id": "user_45",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-01T21:09:49",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_489",
+  "usuario_id": "user_98",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-05-30T08:26:37",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_490",
+  "usuario_id": "user_41",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-05-31T08:47:23",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine",
+   "#humor",
+   "#series"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_491",
+  "usuario_id": "user_288",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-03T19:28:35",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_492",
+  "usuario_id": "user_136",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-04-23T13:25:45",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_493",
+  "usuario_id": "user_151",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-05-26T20:05:07",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_494",
+  "usuario_id": "user_10",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-05-29T05:31:06",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_495",
+  "usuario_id": "user_174",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-18T16:57:48",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#aprendizaje",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_496",
+  "usuario_id": "user_272",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-01T13:21:38",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_497",
+  "usuario_id": "user_151",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-04-03T18:30:02",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_498",
+  "usuario_id": "user_8",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-11T22:09:33",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#educacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_499",
+  "usuario_id": "user_54",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-05-25T12:26:43",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#gaming",
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_500",
+  "usuario_id": "user_300",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-04-15T14:17:57",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#cultura",
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_501",
+  "usuario_id": "user_294",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-13T16:10:27",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_502",
+  "usuario_id": "user_206",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-03T21:11:07",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol",
+   "#running",
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_503",
+  "usuario_id": "user_131",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-04-24T10:56:50",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_504",
+  "usuario_id": "user_95",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-02-03T15:17:02",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_505",
+  "usuario_id": "user_103",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-22T12:56:52",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_506",
+  "usuario_id": "user_77",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-06-14T19:56:24",
+  "categoria": "Cultura",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_507",
+  "usuario_id": "user_151",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-08T10:07:55",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_508",
+  "usuario_id": "user_80",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-02-23T18:53:38",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_509",
+  "usuario_id": "user_199",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-06-28T16:52:13",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica",
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_510",
+  "usuario_id": "user_282",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-05-01T02:25:18",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_511",
+  "usuario_id": "user_260",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-02-26T09:55:43",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_512",
+  "usuario_id": "user_142",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-31T09:34:03",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_513",
+  "usuario_id": "user_288",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-03-04T12:13:42",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_514",
+  "usuario_id": "user_30",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-06-07T07:41:39",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#arte"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_515",
+  "usuario_id": "user_189",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-05-04T17:18:14",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_516",
+  "usuario_id": "user_290",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-04-14T20:21:16",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_517",
+  "usuario_id": "user_112",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-01-11T14:26:55",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#cine"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_518",
+  "usuario_id": "user_211",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-04-03T19:12:32",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_519",
+  "usuario_id": "user_263",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-25T19:20:57",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_520",
+  "usuario_id": "user_274",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-06-01T09:43:31",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_521",
+  "usuario_id": "user_94",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-01-28T13:56:59",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_522",
+  "usuario_id": "user_273",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-05T09:35:10",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_523",
+  "usuario_id": "user_218",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-06-26T11:55:47",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#cine",
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_524",
+  "usuario_id": "user_293",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-06-12T18:25:04",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series",
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_525",
+  "usuario_id": "user_227",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-01-08T20:10:07",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_526",
+  "usuario_id": "user_131",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-01T19:14:53",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_527",
+  "usuario_id": "user_164",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-04-22T12:18:56",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_528",
+  "usuario_id": "user_246",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-02-26T14:40:24",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_529",
+  "usuario_id": "user_290",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-04-21T06:01:24",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#running",
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_530",
+  "usuario_id": "user_50",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-01T18:00:34",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_531",
+  "usuario_id": "user_24",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-19T18:04:39",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#ia",
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_532",
+  "usuario_id": "user_98",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-01-10T18:22:15",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#gaming",
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_533",
+  "usuario_id": "user_151",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-01-16T07:46:49",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_534",
+  "usuario_id": "user_131",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-04-07T07:49:43",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_535",
+  "usuario_id": "user_66",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-03-30T21:23:19",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#series",
+   "#humor"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_536",
+  "usuario_id": "user_273",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-02-10T12:46:45",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#cultura",
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_537",
+  "usuario_id": "user_30",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-05-31T18:32:06",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_538",
+  "usuario_id": "user_256",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-01-16T23:41:36",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_539",
+  "usuario_id": "user_275",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-13T03:23:40",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_540",
+  "usuario_id": "user_154",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-06-11T12:31:31",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_541",
+  "usuario_id": "user_211",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-01-07T14:56:25",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica",
+   "#cultura"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_542",
+  "usuario_id": "user_255",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-04-26T19:13:04",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_543",
+  "usuario_id": "user_103",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-08T22:05:00",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol",
+   "#running"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_544",
+  "usuario_id": "user_167",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-14T23:18:10",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_545",
+  "usuario_id": "user_195",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-05-18T20:52:16",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_546",
+  "usuario_id": "user_142",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-02-13T17:58:18",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#tecnologia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_547",
+  "usuario_id": "user_213",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-06-12T21:59:51",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_548",
+  "usuario_id": "user_289",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-15T18:12:05",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_549",
+  "usuario_id": "user_157",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-01-02T21:13:10",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#gaming",
+   "#cine",
+   "#series"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_550",
+  "usuario_id": "user_174",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-05-09T12:07:15",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_551",
+  "usuario_id": "user_50",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-01T18:36:41",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_552",
+  "usuario_id": "user_203",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-03-29T12:32:38",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_553",
+  "usuario_id": "user_103",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-30T10:00:55",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#gadgets",
+   "#innovacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_554",
+  "usuario_id": "user_211",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-02T16:23:27",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_555",
+  "usuario_id": "user_147",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-05-12T14:58:10",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_556",
+  "usuario_id": "user_21",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-04-10T14:54:50",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_557",
+  "usuario_id": "user_112",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-03-21T08:59:10",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_558",
+  "usuario_id": "user_45",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-05-06T21:34:13",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#tecnologia"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_559",
+  "usuario_id": "user_130",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-02-19T06:44:08",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#tips"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_560",
+  "usuario_id": "user_153",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-04-25T19:03:11",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_561",
+  "usuario_id": "user_242",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-06-06T08:41:38",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#educacion",
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_562",
+  "usuario_id": "user_88",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-05-26T07:51:43",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#gadgets"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_563",
+  "usuario_id": "user_235",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-06-17T22:46:07",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#libros",
+   "#musica"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_564",
+  "usuario_id": "user_151",
+  "contenido": "Ranking de películas del mes.",
+  "fecha_publicacion": "2025-06-08T23:17:53",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#cine"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_565",
+  "usuario_id": "user_82",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-01-16T17:57:02",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_566",
+  "usuario_id": "user_121",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-04-30T16:21:14",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor",
+   "#series",
+   "#cine"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_567",
+  "usuario_id": "user_255",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-02-10T18:51:16",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#humor"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_568",
+  "usuario_id": "user_218",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-06-08T07:35:28",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_569",
+  "usuario_id": "user_8",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-04-10T19:19:43",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#deportes"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_570",
+  "usuario_id": "user_213",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-04-12T12:27:34",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_571",
+  "usuario_id": "user_103",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-02-23T22:02:53",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_572",
+  "usuario_id": "user_30",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-28T13:31:10",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_573",
+  "usuario_id": "user_97",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-02-28T20:43:52",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#gadgets",
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_574",
+  "usuario_id": "user_195",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-02-18T16:31:01",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_575",
+  "usuario_id": "user_196",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-05-01T11:51:27",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_576",
+  "usuario_id": "user_150",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-03-17T12:54:23",
+  "categoria": "Tecnología",
+  "hashtags": [],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_577",
+  "usuario_id": "user_151",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-01-22T17:05:01",
+  "categoria": "Educación",
+  "hashtags": [
+   "#tips",
+   "#estudio",
+   "#aprendizaje"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_578",
+  "usuario_id": "user_151",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-03-16T14:34:04",
+  "categoria": "Educación",
+  "hashtags": [],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_579",
+  "usuario_id": "user_293",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-15T19:14:12",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_580",
+  "usuario_id": "user_176",
+  "contenido": "¿Vale la pena cambiar de notebook este año?",
+  "fecha_publicacion": "2025-04-06T01:04:00",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#innovacion",
+   "#ia",
+   "#tecnologia"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_581",
+  "usuario_id": "user_254",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-03-12T12:17:40",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_582",
+  "usuario_id": "user_35",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-02-17T23:38:13",
+  "categoria": "Educación",
+  "hashtags": [
+   "#estudio",
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_583",
+  "usuario_id": "user_218",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-05-03T15:19:05",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_584",
+  "usuario_id": "user_39",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-05-21T01:36:27",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis",
+   "#futbol",
+   "#deportes"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_585",
+  "usuario_id": "user_259",
+  "contenido": "Las series más comentadas de la semana.",
+  "fecha_publicacion": "2025-04-01T19:35:39",
+  "categoria": "Entretenimiento",
+  "hashtags": [],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_586",
+  "usuario_id": "user_224",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-02-15T07:50:37",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_587",
+  "usuario_id": "user_2",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-01-18T15:48:06",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#deportes",
+   "#futbol"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_588",
+  "usuario_id": "user_142",
+  "contenido": "Cómo organizar tu semana de pruebas.",
+  "fecha_publicacion": "2025-03-19T16:49:39",
+  "categoria": "Educación",
+  "hashtags": [
+   "#educacion",
+   "#aprendizaje"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_589",
+  "usuario_id": "user_35",
+  "contenido": "Así se vivió el festival del fin de semana.",
+  "fecha_publicacion": "2025-06-27T07:21:42",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_590",
+  "usuario_id": "user_218",
+  "contenido": "Una exposición que no te puedes perder.",
+  "fecha_publicacion": "2025-02-19T17:41:22",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#cultura",
+   "#libros",
+   "#arte"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_591",
+  "usuario_id": "user_272",
+  "contenido": "Técnicas de estudio que sí funcionan.",
+  "fecha_publicacion": "2025-04-13T19:31:14",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_592",
+  "usuario_id": "user_97",
+  "contenido": "Recursos gratuitos para aprender programación.",
+  "fecha_publicacion": "2025-05-10T09:05:44",
+  "categoria": "Educación",
+  "hashtags": [
+   "#aprendizaje",
+   "#estudio"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_593",
+  "usuario_id": "user_46",
+  "contenido": "Cinco herramientas de IA que te ahorran tiempo.",
+  "fecha_publicacion": "2025-04-15T17:09:55",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#tecnologia",
+   "#gadgets"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_594",
+  "usuario_id": "user_91",
+  "contenido": "Lo que dejó el último estreno.",
+  "fecha_publicacion": "2025-05-21T15:06:58",
+  "categoria": "Entretenimiento",
+  "hashtags": [
+   "#series"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_595",
+  "usuario_id": "user_161",
+  "contenido": "Resumen de la fecha del campeonato.",
+  "fecha_publicacion": "2025-06-10T10:30:02",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#futbol"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_596",
+  "usuario_id": "user_72",
+  "contenido": "Los mejores momentos del partido.",
+  "fecha_publicacion": "2025-03-12T08:53:54",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#running",
+   "#tenis",
+   "#deportes"
+  ],
+  "tipo": "Texto"
+ },
+ {
+  "_id": "pub_597",
+  "usuario_id": "user_189",
+  "contenido": "Rutina de 20 minutos para empezar a correr.",
+  "fecha_publicacion": "2025-06-02T22:18:26",
+  "categoria": "Deportes",
+  "hashtags": [
+   "#tenis"
+  ],
+  "tipo": "Imagen"
+ },
+ {
+  "_id": "pub_598",
+  "usuario_id": "user_89",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-08T12:33:49",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#arte",
+   "#musica",
+   "#cultura"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_599",
+  "usuario_id": "user_31",
+  "contenido": "Probamos el nuevo teléfono y estas son nuestras impresiones.",
+  "fecha_publicacion": "2025-03-03T20:13:40",
+  "categoria": "Tecnología",
+  "hashtags": [
+   "#ia",
+   "#innovacion"
+  ],
+  "tipo": "Video"
+ },
+ {
+  "_id": "pub_600",
+  "usuario_id": "user_272",
+  "contenido": "Recomendaciones de libros para este mes.",
+  "fecha_publicacion": "2025-05-30T09:13:41",
+  "categoria": "Cultura",
+  "hashtags": [
+   "#musica",
+   "#libros"
+  ],
+  "tipo": "Imagen"
+ }
+]

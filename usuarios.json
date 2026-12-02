@@ -1,0 +1,2702 @@
+[
+ {
+  "_id": "user_1",
+  "nombre": "Josefa Araya",
+  "correo": "josefa.araya1@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2023-09-18T17:17:22",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_2",
+  "nombre": "Emilio Flores",
+  "correo": "emilio.flores2@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-09-17T17:27:22",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_3",
+  "nombre": "Andrés Vargas",
+  "correo": "andres.vargas3@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-06-07T14:36:24",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_4",
+  "nombre": "Joaquín Sepúlveda",
+  "correo": "joaquin.sepulveda4@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-06-14T06:10:25",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_5",
+  "nombre": "Andrés Ramírez",
+  "correo": "andres.ramirez5@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-05-04T12:40:08",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_6",
+  "nombre": "Tomás Herrera",
+  "correo": "tomas.herrera6@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Otro",
+  "fecha_registro": "2025-01-30T09:53:13",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_7",
+  "nombre": "Paula Rojas",
+  "correo": "paula.rojas7@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-02-12T21:32:47",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_8",
+  "nombre": "Carolina Sepúlveda",
+  "correo": "carolina.sepulveda8@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-01-03T03:26:03",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_9",
+  "nombre": "Isidora López",
+  "correo": "isidora.lopez9@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-03T15:40:44",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_10",
+  "nombre": "Josefa Herrera",
+  "correo": "josefa.herrera10@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-09T03:53:27",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_11",
+  "nombre": "Josefa Martínez",
+  "correo": "josefa.martinez11@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-11T01:43:27",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_12",
+  "nombre": "Josefa Herrera",
+  "correo": "josefa.herrera12@correo-ejemplo.com",
+  "pais": "chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-12-22T09:26:48",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_13",
+  "nombre": "Gabriel Ortiz",
+  "correo": "gabriel.ortiz13@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2025-01-08T03:34:53",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_14",
+  "nombre": "Renata Ortiz",
+  "correo": "renata.ortiz14@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-19T02:46:06",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_15",
+  "nombre": "Andrés Reyes",
+  "correo": "andres.reyes15@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-27T19:19:21",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_16",
+  "nombre": "Daniela Flores",
+  "correo": "daniela.flores16@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-24T20:05:12",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_17",
+  "nombre": "Cristóbal Fuentes",
+  "correo": "cristobal.fuentes17@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-04-07T02:39:31",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_18",
+  "nombre": "Andrea Hernández",
+  "correo": "andrea.hernandez18@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-15T05:16:05",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_19",
+  "nombre": "Renata Hernández",
+  "correo": "renata.hernandez19@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2025-04-02T16:59:25",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_20",
+  "nombre": "Valentina Medina",
+  "correo": "valentina.medina20@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-06-20T11:19:05",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_21",
+  "nombre": "Josefa Martínez",
+  "correo": "josefa.martinez21@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2023-11-20T04:16:39",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_22",
+  "nombre": "Andrés Rojas",
+  "correo": "andres.rojas22@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2025-06-01T14:03:19",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_23",
+  "nombre": "Florencia Pérez",
+  "correo": "florencia.perez23@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-11T21:35:08",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_24",
+  "nombre": "Agustina Navarro",
+  "correo": "agustina.navarro24@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-16T21:43:00",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_25",
+  "nombre": "Andrea Muñoz",
+  "correo": "andrea.munoz25@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-25T13:52:55",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_26",
+  "nombre": "Diego González",
+  "correo": "diego.gonzalez26@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-09-25T21:07:39",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_27",
+  "nombre": "Andrés Reyes",
+  "correo": "andres.reyes27@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2023-10-13T18:03:29",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_28",
+  "nombre": "Catalina Valenzuela",
+  "correo": "catalina.valenzuela28@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-27T00:41:19",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_29",
+  "nombre": "Javiera Navarro",
+  "correo": "javiera.navarro29@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-02-27T17:12:02",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_30",
+  "nombre": "Florencia López",
+  "correo": "florencia.lopez30@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-07T22:04:44",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_31",
+  "nombre": "Fernanda López",
+  "correo": "fernanda.lopez31@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2023-08-09T21:42:22",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_32",
+  "nombre": "Matías González",
+  "correo": "matias.gonzalez32@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-03-11T13:53:24",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_33",
+  "nombre": "Fernanda Torres",
+  "correo": "fernanda.torres33@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-16T23:44:09",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_34",
+  "nombre": "Carolina Araya",
+  "correo": "carolina.araya34@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-27T03:57:24",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_35",
+  "nombre": "Tomás Flores",
+  "correo": "tomas.flores35@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-11-29T20:16:15",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_36",
+  "nombre": "Agustina Navarro",
+  "correo": "agustina.navarro36@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-06-15T22:33:04",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_37",
+  "nombre": "Andrés Reyes",
+  "correo": "andres.reyes37@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-16T21:35:07",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_38",
+  "nombre": "Gabriel Ortiz",
+  "correo": "gabriel.ortiz38@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Masculino",
+  "fecha_registro": "2023-11-02T13:53:56",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_39",
+  "nombre": "Martina Fuentes",
+  "correo": "martina.fuentes39@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-05T05:32:57",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_40",
+  "nombre": "Lucía Soto",
+  "correo": "lucia.soto40@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-21T11:58:52",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_41",
+  "nombre": "Felipe Hernández",
+  "correo": "felipe.hernandez41@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-07T09:06:29",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_42",
+  "nombre": "Josefa Herrera",
+  "correo": "josefa.herrera42@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-09-12T10:50:19",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_43",
+  "nombre": "Isidora Ortiz",
+  "correo": "isidora.ortiz43@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-03-13T15:53:17",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_44",
+  "nombre": "Sebastián González",
+  "correo": "sebastian.gonzalez44@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-10-30T18:12:06",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_45",
+  "nombre": "Rodrigo Contreras",
+  "correo": "rodrigo.contreras45@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-01-07T03:26:28",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_46",
+  "nombre": "Nicolás Espinoza",
+  "correo": "nicolas.espinoza46@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-25T05:45:33",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_47",
+  "nombre": "Martina Díaz",
+  "correo": "martina.diaz47@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2023-11-11T00:47:56",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_48",
+  "nombre": "Lucía Gutiérrez",
+  "correo": "lucia.gutierrez48@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-11-13T17:16:34",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_49",
+  "nombre": "Martín Espinoza",
+  "correo": "martin.espinoza49@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-02-12T01:18:25",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_50",
+  "nombre": "Martina Rojas",
+  "correo": "martina.rojas50@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-04T00:36:35",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_51",
+  "nombre": "Ignacio González",
+  "correo": "ignacio.gonzalez51@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-12-30T16:55:08",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_52",
+  "nombre": "Agustina Espinoza",
+  "correo": "agustina.espinoza52@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2025-04-26T23:51:20",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_53",
+  "nombre": "Emilio Castillo",
+  "correo": "emilio.castillo53@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-10-20T19:07:51",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_54",
+  "nombre": "Andrea Contreras",
+  "correo": "andrea.contreras54@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-05-26T23:31:35",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_55",
+  "nombre": "Agustín Castro",
+  "correo": "agustin.castro55@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-12T09:44:44",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_56",
+  "nombre": "Agustín Muñoz",
+  "correo": "agustin.munoz56@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-06-04T05:26:56",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_57",
+  "nombre": "Paula Sepúlveda",
+  "correo": "paula.sepulveda57@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2025-02-17T10:00:21",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_58",
+  "nombre": "Florencia Morales",
+  "correo": "florencia.morales58@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-16T17:51:42",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_59",
+  "nombre": "Agustina Muñoz",
+  "correo": "agustina.munoz59@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-09-26T10:58:17",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_60",
+  "nombre": "Valentina Pérez",
+  "correo": "valentina.perez60@correo-ejemplo.com",
+  "pais": " Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-06T16:00:12",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_61",
+  "nombre": "Matías Fuentes",
+  "correo": "matias.fuentes61@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-04-02T11:47:19",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_62",
+  "nombre": "Florencia Ramírez",
+  "correo": "florencia.ramirez62@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-10-06T06:02:50",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_63",
+  "nombre": "Agustina Ramírez",
+  "correo": "agustina.ramirez63@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-21T14:53:03",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_64",
+  "nombre": "Camila González",
+  "correo": "camila.gonzalez64@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-06T22:17:09",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_65",
+  "nombre": "Diego Castillo",
+  "correo": "diego.castillo65@correo-ejemplo.com",
+  "pais": "colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2025-04-13T02:24:27",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_66",
+  "nombre": "Josefa Medina",
+  "correo": "josefa.medina66@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-11-03T16:05:50",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_67",
+  "nombre": "Benjamín Ramírez",
+  "correo": "benjamin.ramirez67@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Masculino",
+  "fecha_registro": "2024-10-30T16:07:27",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_68",
+  "nombre": "Sofía Ramírez",
+  "correo": "sofia.ramirez68@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2023-10-26T03:59:19",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_69",
+  "nombre": "Cristóbal Reyes",
+  "correo": "cristobal.reyes69@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Masculino",
+  "fecha_registro": "2025-03-05T17:43:09",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_70",
+  "nombre": "Lucas Castro",
+  "correo": "lucas.castro70@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-04-04T22:16:29",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_71",
+  "nombre": "Renata Ortiz",
+  "correo": "renata.ortiz71@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-23T22:47:24",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_72",
+  "nombre": "Florencia Pérez",
+  "correo": "florencia.perez72@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-05T03:01:09",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_73",
+  "nombre": "Gabriel Reyes",
+  "correo": "gabriel.reyes73@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-30T03:10:04",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_74",
+  "nombre": "Lucía Flores",
+  "correo": "lucia.flores74@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-10-16T03:46:18",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_75",
+  "nombre": "Camila Flores",
+  "correo": "camila.flores75@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-04-20T05:07:58",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_76",
+  "nombre": "Valentina López",
+  "correo": "valentina.lopez76@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-05T06:02:46",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_77",
+  "nombre": "Gabriel Díaz",
+  "correo": "gabriel.diaz77@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-01-20T00:12:18",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_78",
+  "nombre": "Felipe Muñoz",
+  "correo": "felipe.munoz78@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-11-26T09:30:55",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_79",
+  "nombre": "Daniela Sepúlveda",
+  "correo": "daniela.sepulveda79@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-03T11:07:31",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_80",
+  "nombre": "Camila Castro",
+  "correo": "camila.castro80@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-07T20:04:26",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_81",
+  "nombre": "Agustina Soto",
+  "correo": "agustina.soto81@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-23T22:09:29",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_82",
+  "nombre": "Sebastián González",
+  "correo": "sebastian.gonzalez82@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-04T00:09:01",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_83",
+  "nombre": "Matías Medina",
+  "correo": "matias.medina83@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-04-11T19:57:09",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_84",
+  "nombre": "Emilio Valenzuela",
+  "correo": "emilio.valenzuela84@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-09-21T12:59:56",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_85",
+  "nombre": "Tomás López",
+  "correo": "tomas.lopez85@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-02-20T04:16:45",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_86",
+  "nombre": "Renata Díaz",
+  "correo": "renata.diaz86@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-08T20:54:50",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_87",
+  "nombre": "Javier Navarro",
+  "correo": "javier.navarro87@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-09-03T02:50:01",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_88",
+  "nombre": "Agustín Vargas",
+  "correo": "agustin.vargas88@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Otro",
+  "fecha_registro": "2025-02-05T02:23:07",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_89",
+  "nombre": "Florencia Araya",
+  "correo": "florencia.araya89@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-03-07T15:26:42",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_90",
+  "nombre": "Andrés López",
+  "correo": "andres.lopez90@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-11-30T14:45:31",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_91",
+  "nombre": "Lucía Vargas",
+  "correo": "lucia.vargas91@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-05-14T05:21:35",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_92",
+  "nombre": "Nicolás Pérez",
+  "correo": "nicolas.perez92@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-09-13T01:37:37",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_93",
+  "nombre": "Martina Morales",
+  "correo": "martina.morales93@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-03-05T13:52:35",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_94",
+  "nombre": "Martín Pérez",
+  "correo": "martin.perez94@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-25T07:10:46",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_95",
+  "nombre": "Andrés Vargas",
+  "correo": "andres.vargas95@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Otro",
+  "fecha_registro": "2024-02-13T22:39:58",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_96",
+  "nombre": "Cristóbal González",
+  "correo": "cristobal.gonzalez96@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-03-12T16:10:18",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_97",
+  "nombre": "Renata Navarro",
+  "correo": "renata.navarro97@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-11-03T15:43:12",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_98",
+  "nombre": "Rodrigo Araya",
+  "correo": "rodrigo.araya98@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-03-30T12:44:47",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_99",
+  "nombre": "Gabriela Gutiérrez",
+  "correo": "gabriela.gutierrez99@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-24T10:15:48",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_100",
+  "nombre": "Paula Espinoza",
+  "correo": "paula.espinoza100@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-05-18T01:07:23",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_101",
+  "nombre": "Andrés Morales",
+  "correo": "andres.morales101@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-02-08T04:32:15",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_102",
+  "nombre": "Martina Morales",
+  "correo": "martina.morales102@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-12-10T12:13:19",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_103",
+  "nombre": "Emilio Castillo",
+  "correo": "emilio.castillo103@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-09-04T16:12:41",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_104",
+  "nombre": "Matías Díaz",
+  "correo": "matias.diaz104@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-12-18T09:59:33",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_105",
+  "nombre": "Javiera Reyes",
+  "correo": "javiera.reyes105@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-13T21:18:24",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_106",
+  "nombre": "Pablo Flores",
+  "correo": "pablo.flores106@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-22T23:37:53",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_107",
+  "nombre": "Javiera Flores",
+  "correo": "javiera.flores107@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-12-27T16:45:02",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_108",
+  "nombre": "Lucas Morales",
+  "correo": "lucas.morales108@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-10-14T03:57:40",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_109",
+  "nombre": "Lucas Medina",
+  "correo": "lucas.medina109@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-11-11T21:31:28",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_110",
+  "nombre": "Lucía Martínez",
+  "correo": "lucia.martinez110@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-06-27T01:03:03",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_111",
+  "nombre": "Gabriela Sepúlveda",
+  "correo": "gabriela.sepulveda111@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-08-12T02:07:52",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_112",
+  "nombre": "Gabriel Ramírez",
+  "correo": "gabriel.ramirez112@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2025-04-27T10:34:57",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_113",
+  "nombre": "Tomás Castro",
+  "correo": "tomas.castro113@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-09T19:02:31",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_114",
+  "nombre": "Lucas Rodríguez",
+  "correo": "lucas.rodriguez114@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-09-09T13:14:16",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_115",
+  "nombre": "Martina Castro",
+  "correo": "martina.castro115@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-05T10:19:10",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_116",
+  "nombre": "Andrea Contreras",
+  "correo": "andrea.contreras116@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-04T02:36:50",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_117",
+  "nombre": "Gabriel Pérez",
+  "correo": "gabriel.perez117@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2025-03-06T22:00:43",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_118",
+  "nombre": "Andrés Pérez",
+  "correo": "andres.perez118@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2025-04-13T21:37:32",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_119",
+  "nombre": "Gabriela Flores",
+  "correo": "gabriela.flores119@correo-ejemplo.com",
+  "pais": " Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-22T17:26:09",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_120",
+  "nombre": "Diego Gutiérrez",
+  "correo": "diego.gutierrez120@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-03-11T07:02:09",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_121",
+  "nombre": "Benjamín Herrera",
+  "correo": "benjamin.herrera121@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-27T19:34:17",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_122",
+  "nombre": "Javiera Pérez",
+  "correo": "javiera.perez122@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-23T16:16:47",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_123",
+  "nombre": "Javiera Soto",
+  "correo": "javiera.soto123@correo-ejemplo.com",
+  "pais": " Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2025-02-03T14:20:17",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_124",
+  "nombre": "Andrea Torres",
+  "correo": "andrea.torres124@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-23T12:46:44",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_125",
+  "nombre": "Rodrigo Rojas",
+  "correo": "rodrigo.rojas125@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2025-01-31T07:50:04",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_126",
+  "nombre": "Diego Reyes",
+  "correo": "diego.reyes126@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-06-30T17:02:36",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_127",
+  "nombre": "Carolina Castro",
+  "correo": "carolina.castro127@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2025-03-23T19:55:07",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_128",
+  "nombre": "Camila Soto",
+  "correo": "camila.soto128@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-06T00:58:39",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_129",
+  "nombre": "Florencia Contreras",
+  "correo": "florencia.contreras129@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-11-10T13:30:09",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_130",
+  "nombre": "Andrés Contreras",
+  "correo": "andres.contreras130@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-20T05:11:04",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_131",
+  "nombre": "Florencia Hernández",
+  "correo": "florencia.hernandez131@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2024-12-29T14:56:33",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_132",
+  "nombre": "Mariana Navarro",
+  "correo": "mariana.navarro132@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-14T04:00:22",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_133",
+  "nombre": "Nicolás Gutiérrez",
+  "correo": "nicolas.gutierrez133@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-02-07T05:50:52",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_134",
+  "nombre": "Emilio Reyes",
+  "correo": "emilio.reyes134@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-11-11T16:35:01",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_135",
+  "nombre": "Florencia González",
+  "correo": "florencia.gonzalez135@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2023-10-21T12:47:32",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_136",
+  "nombre": "Martín Sepúlveda",
+  "correo": "martin.sepulveda136@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-05-05T08:53:03",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_137",
+  "nombre": "Martín Medina",
+  "correo": "martin.medina137@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-10-16T03:31:38",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_138",
+  "nombre": "Sofía Rodríguez",
+  "correo": "sofia.rodriguez138@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-15T16:01:44",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_139",
+  "nombre": "Agustina Morales",
+  "correo": "agustina.morales139@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-12-11T17:56:42",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_140",
+  "nombre": "Agustina Medina",
+  "correo": "agustina.medina140@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2025-03-29T15:54:24",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_141",
+  "nombre": "Martina Sepúlveda",
+  "correo": "martina.sepulveda141@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-01T10:17:02",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_142",
+  "nombre": "Javier Espinoza",
+  "correo": "javier.espinoza142@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-03-12T16:57:25",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_143",
+  "nombre": "Javier Valenzuela",
+  "correo": "javier.valenzuela143@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-18T01:28:56",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_144",
+  "nombre": "Camila Díaz",
+  "correo": "camila.diaz144@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2023-11-08T15:00:43",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_145",
+  "nombre": "Valentina Gutiérrez",
+  "correo": "valentina.gutierrez145@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2025-02-04T13:05:22",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_146",
+  "nombre": "Paula Reyes",
+  "correo": "paula.reyes146@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-06-30T15:59:30",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_147",
+  "nombre": "Javier Reyes",
+  "correo": "javier.reyes147@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-02T04:41:19",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_148",
+  "nombre": "Ignacio Muñoz",
+  "correo": "ignacio.munoz148@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-10-05T16:26:23",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_149",
+  "nombre": "Fernanda Espinoza",
+  "correo": "fernanda.espinoza149@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-22T09:53:31",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_150",
+  "nombre": "Antonia López",
+  "correo": "antonia.lopez150@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-15T07:17:27",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_151",
+  "nombre": "Sofía Castro",
+  "correo": "sofia.castro151@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-24T14:58:42",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_152",
+  "nombre": "Pablo González",
+  "correo": "pablo.gonzalez152@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2025-05-06T08:58:33",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_153",
+  "nombre": "Joaquín Espinoza",
+  "correo": "joaquin.espinoza153@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-12-16T09:28:55",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_154",
+  "nombre": "Javier López",
+  "correo": "javier.lopez154@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2025-03-14T17:26:31",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_155",
+  "nombre": "Sebastián González",
+  "correo": "sebastian.gonzalez155@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Otro",
+  "fecha_registro": "2023-08-09T16:48:46",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_156",
+  "nombre": "Gabriel Martínez",
+  "correo": "gabriel.martinez156@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Masculino",
+  "fecha_registro": "2023-09-04T16:09:59",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_157",
+  "nombre": "Benjamín Contreras",
+  "correo": "benjamin.contreras157@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-11-02T00:31:44",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_158",
+  "nombre": "Javier Flores",
+  "correo": "javier.flores158@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-04-02T06:08:57",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_159",
+  "nombre": "Felipe Medina",
+  "correo": "felipe.medina159@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Otro",
+  "fecha_registro": "2024-11-01T17:00:06",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_160",
+  "nombre": "Nicolás Castillo",
+  "correo": "nicolas.castillo160@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-07-08T23:04:27",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_161",
+  "nombre": "Isidora Martínez",
+  "correo": "isidora.martinez161@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-02-08T20:13:07",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_162",
+  "nombre": "Martina Rojas",
+  "correo": "martina.rojas162@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2025-01-16T05:26:53",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_163",
+  "nombre": "Gabriel Espinoza",
+  "correo": "gabriel.espinoza163@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-07-19T16:26:22",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_164",
+  "nombre": "Vicente Flores",
+  "correo": "vicente.flores164@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-09-06T22:23:25",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_165",
+  "nombre": "Gabriela Flores",
+  "correo": "gabriela.flores165@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-12-06T04:27:24",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_166",
+  "nombre": "Javiera Flores",
+  "correo": "javiera.flores166@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-02-07T10:52:26",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_167",
+  "nombre": "Javiera Hernández",
+  "correo": "javiera.hernandez167@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-03-24T10:47:04",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_168",
+  "nombre": "Pablo Castro",
+  "correo": "pablo.castro168@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-05T21:43:40",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_169",
+  "nombre": "Catalina Ramírez",
+  "correo": "catalina.ramirez169@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-11-14T11:24:11",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_170",
+  "nombre": "Camila Medina",
+  "correo": "camila.medina170@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-12-24T03:15:19",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_171",
+  "nombre": "Carolina Morales",
+  "correo": "carolina.morales171@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-02T11:37:31",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_172",
+  "nombre": "Matías Castillo",
+  "correo": "matias.castillo172@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-09-28T18:35:41",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_173",
+  "nombre": "Daniela Valenzuela",
+  "correo": "daniela.valenzuela173@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-12-10T06:56:26",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_174",
+  "nombre": "Agustina González",
+  "correo": "agustina.gonzalez174@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2024-03-23T01:36:38",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_175",
+  "nombre": "Mariana Espinoza",
+  "correo": "mariana.espinoza175@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-11-28T02:55:07",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_176",
+  "nombre": "Emilio Araya",
+  "correo": "emilio.araya176@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Masculino",
+  "fecha_registro": "2024-07-06T08:45:07",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_177",
+  "nombre": "Andrea Araya",
+  "correo": "andrea.araya177@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-05-12T16:17:49",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_178",
+  "nombre": "Andrea Sepúlveda",
+  "correo": "andrea.sepulveda178@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-22T00:56:23",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_179",
+  "nombre": "Carolina Díaz",
+  "correo": "carolina.diaz179@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-04-07T04:37:05",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_180",
+  "nombre": "Cristóbal Martínez",
+  "correo": "cristobal.martinez180@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-06-09T20:53:17",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_181",
+  "nombre": "Martín Hernández",
+  "correo": "martin.hernandez181@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-05-14T19:11:09",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_182",
+  "nombre": "Sebastián Díaz",
+  "correo": "sebastian.diaz182@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-24T19:05:12",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_183",
+  "nombre": "Carolina Reyes",
+  "correo": "carolina.reyes183@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Otro",
+  "fecha_registro": "2024-05-09T07:22:51",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_184",
+  "nombre": "Lucas Soto",
+  "correo": "lucas.soto184@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2023-12-26T12:39:42",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_185",
+  "nombre": "Rodrigo López",
+  "correo": "rodrigo.lopez185@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-30T11:33:52",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_186",
+  "nombre": "Cristóbal Reyes",
+  "correo": "cristobal.reyes186@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-05-03T08:40:25",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_187",
+  "nombre": "Josefa Sepúlveda",
+  "correo": "josefa.sepulveda187@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-25T11:52:16",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_188",
+  "nombre": "Florencia Ramírez",
+  "correo": "florencia.ramirez188@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-06-10T12:12:36",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_189",
+  "nombre": "Benjamín Valenzuela",
+  "correo": "benjamin.valenzuela189@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-29T02:06:19",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_190",
+  "nombre": "Rodrigo Sepúlveda",
+  "correo": "rodrigo.sepulveda190@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2023-12-23T09:46:04",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_191",
+  "nombre": "Rodrigo Ortiz",
+  "correo": "rodrigo.ortiz191@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-07-31T19:20:14",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_192",
+  "nombre": "Emilio Araya",
+  "correo": "emilio.araya192@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-03-29T09:57:24",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_193",
+  "nombre": "Matías Fuentes",
+  "correo": "matias.fuentes193@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-04-26T21:51:24",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_194",
+  "nombre": "Vicente Flores",
+  "correo": "vicente.flores194@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-04-02T16:34:19",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_195",
+  "nombre": "Matías Díaz",
+  "correo": "matias.diaz195@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-11-13T18:54:09",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_196",
+  "nombre": "Javiera Fuentes",
+  "correo": "javiera.fuentes196@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-16T11:45:30",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_197",
+  "nombre": "Fernanda Díaz",
+  "correo": "fernanda.diaz197@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-10-04T15:11:52",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_198",
+  "nombre": "Josefa Ortiz",
+  "correo": "josefa.ortiz198@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-05-19T09:34:53",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_199",
+  "nombre": "Camila Díaz",
+  "correo": "camila.diaz199@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2025-02-11T16:17:22",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_200",
+  "nombre": "Florencia Díaz",
+  "correo": "florencia.diaz200@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2025-04-03T03:24:19",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_201",
+  "nombre": "Rodrigo Castro",
+  "correo": "rodrigo.castro201@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-10-04T17:16:13",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_202",
+  "nombre": "Sofía Pérez",
+  "correo": "sofia.perez202@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2025-04-24T22:57:21",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_203",
+  "nombre": "Rodrigo Herrera",
+  "correo": "rodrigo.herrera203@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Masculino",
+  "fecha_registro": "2025-02-05T07:52:56",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_204",
+  "nombre": "Mariana Fuentes",
+  "correo": "mariana.fuentes204@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2023-08-18T17:04:12",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_205",
+  "nombre": "Renata Rodríguez",
+  "correo": "renata.rodriguez205@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-08-06T13:04:49",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_206",
+  "nombre": "Isidora Martínez",
+  "correo": "isidora.martinez206@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-10T23:38:39",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_207",
+  "nombre": "Javiera González",
+  "correo": "javiera.gonzalez207@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-10T23:33:20",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_208",
+  "nombre": "Florencia Herrera",
+  "correo": "florencia.herrera208@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-12-23T20:58:06",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_209",
+  "nombre": "Ignacio Ortiz",
+  "correo": "ignacio.ortiz209@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-09-21T20:13:14",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_210",
+  "nombre": "Florencia Castro",
+  "correo": "florencia.castro210@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-22T05:56:21",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_211",
+  "nombre": "Emilio Araya",
+  "correo": "emilio.araya211@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-05-21T11:51:10",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_212",
+  "nombre": "Martín Araya",
+  "correo": "martin.araya212@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-05-17T02:29:58",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_213",
+  "nombre": "Nicolás Reyes",
+  "correo": "nicolas.reyes213@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Masculino",
+  "fecha_registro": "2025-01-16T07:39:30",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_214",
+  "nombre": "Josefa Sepúlveda",
+  "correo": "josefa.sepulveda214@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2024-02-27T18:54:11",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_215",
+  "nombre": "Matías Navarro",
+  "correo": "matias.navarro215@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-10-05T02:28:43",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_216",
+  "nombre": "Fernanda Ramírez",
+  "correo": "fernanda.ramirez216@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-11-14T12:05:32",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_217",
+  "nombre": "Gabriela Ramírez",
+  "correo": "gabriela.ramirez217@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-15T10:18:18",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_218",
+  "nombre": "Martín Espinoza",
+  "correo": "martin.espinoza218@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Otro",
+  "fecha_registro": "2024-04-19T03:25:08",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_219",
+  "nombre": "Cristóbal Gutiérrez",
+  "correo": "cristobal.gutierrez219@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-12T00:38:22",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_220",
+  "nombre": "Florencia Hernández",
+  "correo": "florencia.hernandez220@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-18T23:21:26",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_221",
+  "nombre": "Agustina Herrera",
+  "correo": "agustina.herrera221@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-02-17T19:16:29",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_222",
+  "nombre": "Daniela Navarro",
+  "correo": "daniela.navarro222@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2025-01-02T04:43:38",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_223",
+  "nombre": "Valentina Rojas",
+  "correo": "valentina.rojas223@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-08-08T14:58:42",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_224",
+  "nombre": "Emilio Flores",
+  "correo": "emilio.flores224@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-12-06T22:37:32",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_225",
+  "nombre": "Emilio Muñoz",
+  "correo": "emilio.munoz225@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-09-22T23:00:38",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_226",
+  "nombre": "Isidora Navarro",
+  "correo": "isidora.navarro226@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2025-03-07T18:34:53",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_227",
+  "nombre": "Cristóbal Muñoz",
+  "correo": "cristobal.munoz227@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-04-08T18:13:17",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_228",
+  "nombre": "Daniela Fuentes",
+  "correo": "daniela.fuentes228@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-05T10:29:38",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_229",
+  "nombre": "Nicolás Navarro",
+  "correo": "nicolas.navarro229@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-02-28T01:13:12",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_230",
+  "nombre": "Rodrigo Soto",
+  "correo": "rodrigo.soto230@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2025-01-07T00:47:08",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_231",
+  "nombre": "Carolina Fuentes",
+  "correo": "carolina.fuentes231@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-06-07T14:31:49",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_232",
+  "nombre": "Camila Sepúlveda",
+  "correo": "camila.sepulveda232@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-09-12T10:07:44",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_233",
+  "nombre": "Martina Gutiérrez",
+  "correo": "martina.gutierrez233@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-25T16:11:52",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_234",
+  "nombre": "Daniela González",
+  "correo": "daniela.gonzalez234@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2023-11-28T03:47:54",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_235",
+  "nombre": "Gabriela Rojas",
+  "correo": "gabriela.rojas235@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-08T19:05:33",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_236",
+  "nombre": "Martín Flores",
+  "correo": "martin.flores236@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-03-21T05:27:50",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_237",
+  "nombre": "Agustina Díaz",
+  "correo": "agustina.diaz237@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-08-26T19:45:37",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_238",
+  "nombre": "Lucía Herrera",
+  "correo": "lucia.herrera238@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2023-10-15T22:35:33",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_239",
+  "nombre": "Martina Ramírez",
+  "correo": "martina.ramirez239@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-12T06:01:48",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_240",
+  "nombre": "Antonia Contreras",
+  "correo": "antonia.contreras240@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-05T07:59:41",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_241",
+  "nombre": "Emilio Pérez",
+  "correo": "emilio.perez241@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-02-08T21:48:36",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_242",
+  "nombre": "Benjamín Flores",
+  "correo": "benjamin.flores242@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-12-23T19:07:43",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_243",
+  "nombre": "Valentina Navarro",
+  "correo": "valentina.navarro243@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-25T08:27:35",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_244",
+  "nombre": "Joaquín Contreras",
+  "correo": "joaquin.contreras244@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-17T17:28:38",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_245",
+  "nombre": "Tomás Torres",
+  "correo": "tomas.torres245@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-02-17T23:05:18",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_246",
+  "nombre": "Benjamín Navarro",
+  "correo": "benjamin.navarro246@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-02-07T11:35:10",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_247",
+  "nombre": "Nicolás Navarro",
+  "correo": "nicolas.navarro247@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-07-24T08:12:33",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_248",
+  "nombre": "Paula Díaz",
+  "correo": "paula.diaz248@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-08T13:09:07",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_249",
+  "nombre": "Rodrigo Gutiérrez",
+  "correo": "rodrigo.gutierrez249@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-08-03T04:35:20",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_250",
+  "nombre": "Andrés Navarro",
+  "correo": "andres.navarro250@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2024-12-17T21:48:18",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_251",
+  "nombre": "Lucas Castro",
+  "correo": "lucas.castro251@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-24T16:42:52",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_252",
+  "nombre": "Gabriel Rodríguez",
+  "correo": "gabriel.rodriguez252@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-21T07:59:48",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_253",
+  "nombre": "Camila Fuentes",
+  "correo": "camila.fuentes253@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-12-11T20:51:52",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_254",
+  "nombre": "Andrés Pérez",
+  "correo": "andres.perez254@correo-ejemplo.com",
+  "pais": "Argentina ",
+  "genero": "Masculino",
+  "fecha_registro": "2024-07-02T10:52:13",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_255",
+  "nombre": "Agustín Díaz",
+  "correo": "agustin.diaz255@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-05T16:57:41",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_256",
+  "nombre": "Martín Contreras",
+  "correo": "martin.contreras256@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-12-14T00:43:52",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_257",
+  "nombre": "Josefa Torres",
+  "correo": "josefa.torres257@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-05-01T20:12:19",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_258",
+  "nombre": "Diego Medina",
+  "correo": "diego.medina258@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-10-10T16:53:55",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_259",
+  "nombre": "Florencia Sepúlveda",
+  "correo": "florencia.sepulveda259@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-06-03T17:44:55",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_260",
+  "nombre": "Gabriela López",
+  "correo": "gabriela.lopez260@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-09T23:17:05",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_261",
+  "nombre": "Emilio Espinoza",
+  "correo": "emilio.espinoza261@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-07-15T08:34:24",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_262",
+  "nombre": "Sofía Gutiérrez",
+  "correo": "sofia.gutierrez262@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2025-01-26T01:29:08",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_263",
+  "nombre": "Isidora Castro",
+  "correo": "isidora.castro263@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-01-25T03:38:07",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_264",
+  "nombre": "Sofía Gutiérrez",
+  "correo": "sofia.gutierrez264@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-02-25T19:57:33",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_265",
+  "nombre": "Mariana Muñoz",
+  "correo": "mariana.munoz265@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2025-04-24T16:23:29",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_266",
+  "nombre": "Felipe Reyes",
+  "correo": "felipe.reyes266@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2023-08-05T22:23:46",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_267",
+  "nombre": "Javier Morales",
+  "correo": "javier.morales267@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-08-22T06:41:18",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_268",
+  "nombre": "Gabriel Fuentes",
+  "correo": "gabriel.fuentes268@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-05-21T09:17:38",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_269",
+  "nombre": "Martín Díaz",
+  "correo": "martin.diaz269@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-09T02:53:04",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_270",
+  "nombre": "Paula Herrera",
+  "correo": "paula.herrera270@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2024-03-03T16:10:30",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_271",
+  "nombre": "Martina González",
+  "correo": "martina.gonzalez271@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Femenino",
+  "fecha_registro": "2025-06-07T02:42:07",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_272",
+  "nombre": "Andrés Martínez",
+  "correo": "andres.martinez272@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-06T04:14:06",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_273",
+  "nombre": "Catalina Vargas",
+  "correo": "catalina.vargas273@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Otro",
+  "fecha_registro": "2024-01-23T12:35:57",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_274",
+  "nombre": "Javiera López",
+  "correo": "javiera.lopez274@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2024-10-23T02:45:46",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_275",
+  "nombre": "Matías Gutiérrez",
+  "correo": "matias.gutierrez275@correo-ejemplo.com",
+  "pais": "Colombia",
+  "genero": "Masculino",
+  "fecha_registro": "2023-08-23T23:47:28",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_276",
+  "nombre": "Valentina Castillo",
+  "correo": "valentina.castillo276@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2023-10-10T19:16:35",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_277",
+  "nombre": "Matías Espinoza",
+  "correo": "matias.espinoza277@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Masculino",
+  "fecha_registro": "2024-06-09T14:55:29",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_278",
+  "nombre": "Andrea Pérez",
+  "correo": "andrea.perez278@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2023-12-17T23:43:14",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_279",
+  "nombre": "Antonia Muñoz",
+  "correo": "antonia.munoz279@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-26T02:41:46",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_280",
+  "nombre": "Joaquín Ortiz",
+  "correo": "joaquin.ortiz280@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2025-01-02T22:46:13",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_281",
+  "nombre": "Fernanda Sepúlveda",
+  "correo": "fernanda.sepulveda281@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2024-04-02T02:31:40",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_282",
+  "nombre": "Camila Silva",
+  "correo": "camila.silva282@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-31T05:45:36",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_283",
+  "nombre": "Antonia González",
+  "correo": "antonia.gonzalez283@correo-ejemplo.com",
+  "pais": "Ecuador",
+  "genero": "Femenino",
+  "fecha_registro": "2024-02-26T06:41:52",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_284",
+  "nombre": "Mariana Rojas",
+  "correo": "mariana.rojas284@correo-ejemplo.com",
+  "pais": "Argentina",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-17T13:42:11",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_285",
+  "nombre": "Sebastián Medina",
+  "correo": "sebastian.medina285@correo-ejemplo.com",
+  "pais": "COLOMBIA",
+  "genero": "Masculino",
+  "fecha_registro": "2025-06-09T23:50:41",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_286",
+  "nombre": "Diego Fuentes",
+  "correo": "diego.fuentes286@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-08-01T01:11:35",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_287",
+  "nombre": "Emilio Castro",
+  "correo": "emilio.castro287@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-07-03T13:42:36",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_288",
+  "nombre": "Renata Valenzuela",
+  "correo": "renata.valenzuela288@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-09-27T01:13:36",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_289",
+  "nombre": "Andrea Castro",
+  "correo": "andrea.castro289@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2025-01-21T16:30:23",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_290",
+  "nombre": "Renata Muñoz",
+  "correo": "renata.munoz290@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-07-13T00:18:41",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_291",
+  "nombre": "Florencia Díaz",
+  "correo": "florencia.diaz291@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-10T04:11:06",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_292",
+  "nombre": "Emilio Valenzuela",
+  "correo": "emilio.valenzuela292@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2024-02-12T19:14:23",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_293",
+  "nombre": "Cristóbal Torres",
+  "correo": "cristobal.torres293@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Masculino",
+  "fecha_registro": "2024-02-29T21:54:22",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_294",
+  "nombre": "Benjamín Fuentes",
+  "correo": "benjamin.fuentes294@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2023-12-26T12:00:29",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_295",
+  "nombre": "Renata Fuentes",
+  "correo": "renata.fuentes295@correo-ejemplo.com",
+  "pais": "México",
+  "genero": "Femenino",
+  "fecha_registro": "2024-08-06T12:06:12",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_296",
+  "nombre": "Lucas Espinoza",
+  "correo": "lucas.espinoza296@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Masculino",
+  "fecha_registro": "2024-01-14T21:50:19",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_297",
+  "nombre": "Martina Díaz",
+  "correo": "martina.diaz297@correo-ejemplo.com",
+  "pais": "Perú",
+  "genero": "Femenino",
+  "fecha_registro": "2025-05-25T02:59:20",
+  "dispositivo": "Desktop"
+ },
+ {
+  "_id": "user_298",
+  "nombre": "Sebastián López",
+  "correo": "sebastian.lopez298@correo-ejemplo.com",
+  "pais": "Chile",
+  "genero": "Masculino",
+  "fecha_registro": "2025-03-24T12:51:05",
+  "dispositivo": "Tablet"
+ },
+ {
+  "_id": "user_299",
+  "nombre": "Sebastián Herrera",
+  "correo": "sebastian.herrera299@correo-ejemplo.com",
+  "pais": "CHILE",
+  "genero": "Otro",
+  "fecha_registro": "2025-03-22T13:13:38",
+  "dispositivo": "Móvil"
+ },
+ {
+  "_id": "user_300",
+  "nombre": "Andrea Herrera",
+  "correo": "andrea.herrera300@correo-ejemplo.com",
+  "pais": "ECUADOR",
+  "genero": "Femenino",
+  "fecha_registro": "2023-07-12T12:31:06",
+  "dispositivo": "Móvil"
+ }
+]
