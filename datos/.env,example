@@ -1,0 +1,3 @@
+# Copia este archivo como .env y completa los valores 
+NIFI_USER=
+NIFI_PASSWORD=
